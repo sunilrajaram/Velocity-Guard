@@ -1,0 +1,6 @@
+{
+  "name": "GPS Speed Limit Alert",
+  "description": "Real-time car speed tracker that monitors your actual GPS speed against road speed limits from Google Maps and OSM APIs, playing audible synthesizer signals and voice warnings when you exceed the legal limit.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
